@@ -1,0 +1,129 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap');
+
+/* --- Body and Main Container --- */
+
+body {
+  background-color: #121212;
+  background-image: linear-gradient(135deg, #0d1117 0%, #121212 100%);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px 0;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* --- General Widget Style --- */
+.widget {
+  background-color: #1e1e1e; /* Darker widget background */
+  border-radius: 15px;
+  padding: 25px 35px;
+  text-align: center;
+  min-width: 380px;
+  border: 1px solid #00aaff; /* Neon blue border */
+  box-shadow: 0 0 15px rgba(0, 170, 255, 0.3), 0 0 20px rgba(0, 170, 255, 0.2) inset;
+}
+
+/* --- Clock & Calendar Styles --- */
+.time {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #00d9ff; /* Bright neon blue */
+  text-shadow: 0 0 8px rgba(0, 217, 255, 0.7);
+}
+
+.date {
+  font-size: 1.1rem;
+  color: #b0b0b0; /* Light gray for secondary text */
+  margin-top: 5px;
+}
+
+/* --- Stopwatch & Timer Styles --- */
+.widget h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #e0e0e0;
+  font-weight: 600;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+.display {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #00d9ff;
+  text-shadow: 0 0 8px rgba(0, 217, 255, 0.7);
+  margin-bottom: 20px;
+}
+
+/* --- Control Buttons --- */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.controls button {
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #00d9ff; /* Neon text */
+  background-color: transparent;
+  border: 2px solid #00aaff; /* Neon border */
+  border-radius: 8px;
+  padding: 10px 22px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.controls button:hover {
+  background-color: #00aaff; /* Fill with neon color on hover */
+  color: #121212; /* Dark text on hover */
+  box-shadow: 0 0 15px rgba(0, 170, 255, 0.5);
+}
+
+/* --- Timer Input Styles --- */
+.timer-input {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.timer-input input {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  width: 70px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 2px solid #555;
+  background: #2e2e2e;
+  color: #fafafa;
+  text-align: center;
+}
+
+.timer-input input:disabled {
+  background-color: #2a2a2a;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.timer-input label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #b0b0b0;
+}
+
